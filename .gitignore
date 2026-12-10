@@ -1,0 +1,13 @@
+# Системные файлы macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Скрытые папки и кэш редакторов
+.vscode/
+.idea/
+
+# Логи и переменные окружения
+*.log
+.env
